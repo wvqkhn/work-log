@@ -1,0 +1,15 @@
+name = "worklog-gateway"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+# 可选：把自定义域绑定到 Worker，Worker 内部反代到 Pages 站点。
+# 适用场景：你的 Cloudflare Token 只有 Pages/Workers 权限、没有 Zone DNS 写权限时，
+# Workers 自定义域会在部署时自动创建 DNS 记录，比 Pages 原生自定义域更省事。
+#
+# 用法：把下面的域名换成你自己的，然后在本目录执行 `npx wrangler deploy`。
+routes = [
+  { pattern = "log.example.com", custom_domain = true }
+]
+
+# Worker 内部反代的 Pages 站点地址，改成你自己的 <project>.pages.dev
+# 见 index.js 里的 ORIGIN 常量

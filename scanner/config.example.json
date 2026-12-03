@@ -1,0 +1,13 @@
+{
+  "authors": [
+    "you@example.com",
+    "your-git-name"
+  ],
+  "roots": [
+    "/Users/you/code",
+    "/Users/you/doc"
+  ],
+  "sites": [
+    "https://your-project.pages.dev"
+  ]
+}

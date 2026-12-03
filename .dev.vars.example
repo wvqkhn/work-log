@@ -1,0 +1,4 @@
+# 本地开发用：复制为 .dev.vars（不要提交）
+# 生产环境用 `npx wrangler pages secret put` 设置同名变量
+WORKLOG_PASSWORD=change-me
+WORKLOG_SECRET=random-long-string

@@ -1,0 +1,17 @@
+# Cloudflare / Wrangler
+.wrangler/
+.dev.vars
+.dev.vars.local
+.dev.vars.*.local
+!.dev.vars.example
+
+# 扫描器本地配置与产物（含个人仓库路径与提交记录）
+scanner/config.json
+scanner/repos.json
+scanner/out/
+
+# 系统 / 编辑器
+.DS_Store
+*.log
+node_modules/
+__pycache__/

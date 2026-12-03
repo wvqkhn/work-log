@@ -1,0 +1,9 @@
+name = "worklog"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "worklog"
+# 运行 `npx wrangler d1 create worklog` 后把输出的 database_id 填在这里
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
