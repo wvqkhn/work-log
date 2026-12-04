@@ -34,7 +34,7 @@
 ## 从零部署
 
 ```bash
-git clone https://github.com/<you>/work-log.git
+git clone https://github.com/wvqkhn/work-log.git
 cd work-log
 npm i -g wrangler        # 或者直接用 npx wrangler
 wrangler login

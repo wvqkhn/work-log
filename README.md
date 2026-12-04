@@ -34,7 +34,7 @@ Total footprint is a few hundred KB, and it costs nothing on the Cloudflare free
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/work-log.git
+git clone https://github.com/wvqkhn/work-log.git
 cd work-log
 npm i -g wrangler        # or use `npx wrangler`
 wrangler login
